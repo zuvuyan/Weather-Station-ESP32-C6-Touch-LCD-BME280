@@ -52,7 +52,7 @@ const unsigned long TAP_GAP_MS = 150;
 // ---- user-adjustable calibration -------------------------------------------
 // Temperature offset in degrees C, added to the raw reading. Negative trims
 // down (e.g. to cancel sensor self-heating).
-#define TEMP_CAL_C   -1.4
+#define TEMP_CAL_C   -0.4
 
 // Station altitude above sea level, in metres. Used to reduce the measured
 // (station) pressure to its sea-level equivalent.

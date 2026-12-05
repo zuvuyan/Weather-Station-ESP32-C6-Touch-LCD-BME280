@@ -138,12 +138,12 @@ esptool --chip esp32c6 --port <PORT> write-flash 0x0 defaultFW.bin
 Settings near the top of `WeatherLCD/WeatherLCD.ino`:
 
 ```c
-#define TEMP_CAL_C   -1.4     // °C added to every reading; negative cancels self-heating
+#define TEMP_CAL_C   -0.4     // °C added to every reading; negative cancels self-heating
 #define ALTITUDE_M    123.0   // your altitude above sea level, in metres
 ```
 
-- **`TEMP_CAL_C`** — `-1.4` was measured on the earlier Uno build. Compare against a reference
-  thermometer and set it again for your layout; keep the sensor away from the board and screen.
+- **`TEMP_CAL_C`** — `-0.4` suits this build. Compare against a reference thermometer and set it
+  again for your layout; keep the sensor away from the board and screen.
 - **`ALTITUDE_M`** — needed for the sea-level pressure reduction. Roughly **+12 hPa per 100 m**.
   Find yours with the [Open-Meteo elevation API](https://open-meteo.com/en/docs/elevation-api)
   or a topographic map.
