@@ -1,7 +1,7 @@
 # Weather Station — ESP32-C6 Touch LCD + BME280
 
-[![Build](https://github.com/zuvuyan/ESP32-C6-Touch-LCD/actions/workflows/build.yml/badge.svg)](https://github.com/zuvuyan/ESP32-C6-Touch-LCD/actions/workflows/build.yml)
-[![License](https://img.shields.io/github/license/zuvuyan/ESP32-C6-Touch-LCD?color=blue)](LICENSE)
+[![Build](https://github.com/zuvuyan/Weather-Station-ESP32-C6-Touch-LCD-BME280/actions/workflows/build.yml/badge.svg)](https://github.com/zuvuyan/Weather-Station-ESP32-C6-Touch-LCD-BME280/actions/workflows/build.yml)
+[![License](https://img.shields.io/github/license/zuvuyan/Weather-Station-ESP32-C6-Touch-LCD-BME280?color=blue)](LICENSE)
 [![Platform: Arduino](https://img.shields.io/badge/platform-Arduino-00979D?logo=arduino&logoColor=white)](https://www.arduino.cc/)
 [![Board: ESP32-C6](https://img.shields.io/badge/board-ESP32--C6--Touch--LCD--1.47-E7352C)](https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.47)
 [![Sensor: BME280](https://img.shields.io/badge/sensor-BME280-e10098)](https://www.bosch-sensortec.com/products/environmental-sensors/humidity-sensors-bme280/)
