@@ -14,3 +14,6 @@ Thumbs.db
 .vscode/
 *.tmp
 *~
+
+# Original photo: contains location metadata. docs/result.jpg is the clean copy.
+/ESP32-C6-Touch-Westherstation.jpg

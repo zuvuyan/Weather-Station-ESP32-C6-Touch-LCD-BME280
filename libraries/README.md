@@ -1,25 +1,16 @@
-# Bundled libraries
+# Bundled library
 
-Neither library below is in the Arduino Library Manager, so both are vendored here to make the
-project build from a clean checkout. They are unmodified copies.
+This library is not in the Arduino Library Manager, so it is vendored here to make the project
+build from a clean checkout. It is an unmodified copy.
 
-**To use them:** either copy each folder into your Arduino sketchbook `libraries/` directory
+**To use it:** either copy the folder into your Arduino sketchbook `libraries/` directory
 (`~/Arduino/libraries/` on macOS/Linux, `%USERPROFILE%\Documents\Arduino\libraries\` on
 Windows) and restart the IDE, or build with
 `arduino-cli compile --libraries ./libraries ...` as shown in the top-level README.
 
+The display libraries the sketch uses (Adafruit) are installed from the Library Manager.
+
 ---
-
-## LiquidCrystal_I2C_GY
-
-- **Purpose:** drives an HD44780 character LCD through a *GY-IICLCD*–style PCF8574 I²C backpack,
-  whose expander-bit-to-LCD-pin wiring differs from the mass-market backpack (RS→P6, RW→P5,
-  E→P4, backlight→P7 active-low, data→P0–P3).
-- **Upstream:** <https://github.com/t3chguy/LiquidCrystal_I2C_GY> (the `-master` snapshot,
-  library version "V2.0" per the source header).
-- **License:** MIT — see `LiquidCrystal_I2C_GY/LICENSE` (Copyright (c) 2015 Michael Telatynski).
-- **Changes:** none. The upstream `info/` folder (datasheet PDFs and photos) was omitted to keep
-  the repo small.
 
 ## cactus_io_BME280_I2C
 

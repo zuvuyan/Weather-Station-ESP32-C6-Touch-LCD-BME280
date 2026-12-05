@@ -1,4 +1,4 @@
-Weather Station (Uno + BME280 + LCD)
+Weather Station (ESP32-C6 Touch LCD + BME280)
 Copyright 2026 Zuvuyan (https://github.com/Zuvuyan)
 
 Licensed under the Apache License, Version 2.0 (the "License");
@@ -9,13 +9,15 @@ You may obtain a copy of the License at
 
 ------------------------------------------------------------------------
 
-This product bundles third-party software in the libraries/ directory.
-Each is redistributed unmodified and remains under its own license:
+The JD9853 display register table in WeatherLCD/WeatherLCD.ino is adapted
+from Waveshare's demo code for the ESP32-C6-Touch-LCD-1.47, published under
+the Apache License 2.0:
+https://github.com/waveshareteam/ESP32-C6-Touch-LCD-1.47
 
-* LiquidCrystal_I2C_GY
-  MIT License, Copyright (c) 2015 Michael Telatynski.
-  https://github.com/t3chguy/LiquidCrystal_I2C_GY
-  Full license text: libraries/LiquidCrystal_I2C_GY/LICENSE
+------------------------------------------------------------------------
+
+This product bundles third-party software in the libraries/ directory.
+It is redistributed unmodified and remains under its own license:
 
 * cactus_io_BME280_I2C
   From cactus.io ("cactus.io BME280 library").

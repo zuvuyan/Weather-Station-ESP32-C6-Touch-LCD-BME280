@@ -13,9 +13,12 @@ on:
       - ".github/workflows/build.yml"
   workflow_dispatch:
 
+env:
+  ESP32_INDEX: https://espressif.github.io/arduino-esp32/package_esp32_index.json
+
 jobs:
   compile:
-    name: Compile for Arduino Uno
+    name: Compile for ESP32-C6
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -24,15 +27,22 @@ jobs:
       - name: Install arduino-cli
         uses: arduino/setup-arduino-cli@v2
 
-      - name: Install the AVR core
+      - name: Install the ESP32 core
         run: |
-          arduino-cli core update-index
-          arduino-cli core install arduino:avr
+          arduino-cli core update-index --additional-urls "$ESP32_INDEX"
+          arduino-cli core install esp32:esp32@3.3.11 --additional-urls "$ESP32_INDEX"
+
+      - name: Install the display libraries
+        run: >
+          arduino-cli lib install
+          "Adafruit ST7735 and ST7789 Library@1.11.0"
+          "Adafruit GFX Library@1.12.6"
+          "Adafruit BusIO@1.17.4"
 
       - name: Compile WeatherLCD
         run: >
           arduino-cli compile
-          --fqbn arduino:avr:uno
+          --fqbn esp32:esp32:esp32c6:CDCOnBoot=cdc,FlashSize=8M,PartitionScheme=default_8MB
           --libraries ./libraries
           --warnings all
           ./WeatherLCD
